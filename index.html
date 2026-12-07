@@ -7,6 +7,7 @@
   <meta name="description" content="Carnets de voyage digitaux pour la Guadeloupe, créés sur mesure : un questionnaire sur tes dates, ton groupe et tes envies, et un E-carnet unique, testé localement.">
   <meta name="theme-color" content="#d1825f">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Carnet Tropikal">
   <meta property="og:title" content="Carnet Tropikal — Ton voyage en Guadeloupe, déjà organisé">
   <meta property="og:description" content="Un E-carnet unique, construit selon tes dates, ton groupe et tes envies. Testé localement en Guadeloupe.">
   <meta property="og:url" content="https://carnet-tropikal.com/">
@@ -20,6 +21,43 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://carnet-tropikal.com/#organisation",
+        "name": "Carnet Tropikal",
+        "url": "https://carnet-tropikal.com/",
+        "logo": "https://carnet-tropikal.com/assets/logo-carnet-tropikal.png",
+        "image": "https://carnet-tropikal.com/assets/og-image.jpg",
+        "description": "Carnets de voyage digitaux sur mesure pour la Guadeloupe, créés et testés sur place.",
+        "email": "carnettropikal@gmail.com",
+        "telephone": "+590691261039",
+        "areaServed": { "@type": "AdministrativeArea", "name": "Guadeloupe" },
+        "parentOrganization": { "@type": "Organization", "name": "Tropikal Conciergerie", "url": "https://www.tropikalconciergerie.com" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://carnet-tropikal.com/#site",
+        "url": "https://carnet-tropikal.com/",
+        "name": "Carnet Tropikal",
+        "inLanguage": "fr-FR",
+        "publisher": { "@id": "https://carnet-tropikal.com/#organisation" }
+      },
+      {
+        "@type": "Service",
+        "name": "E-carnet de voyage sur mesure en Guadeloupe",
+        "serviceType": "Itinéraire de voyage personnalisé",
+        "description": "Un carnet de voyage digital unique, construit selon tes dates, ton groupe et tes envies : itinéraire jour par jour, adresses locales testées, cartes, budget et liens de réservation, sur mobile et en PDF.",
+        "provider": { "@id": "https://carnet-tropikal.com/#organisation" },
+        "areaServed": { "@type": "AdministrativeArea", "name": "Guadeloupe" },
+        "audience": { "@type": "Audience", "audienceType": "Voyageurs en Guadeloupe" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -35,7 +73,7 @@
     <nav class="nav__links" id="menu" aria-label="Navigation principale">
       <a href="#carnets">E-carnets</a>
       <a href="#fonctionnement">Comment ça marche</a>
-      <a href="#avis">Avis</a>
+      <a href="#pourquoi">Notre différence</a>
       <a href="#pura-vida">Pura Vida</a>
       <a href="#carnets" class="btn btn--primary btn--sm nav__cta">Créer mon E-carnet</a>
     </nav>
@@ -51,17 +89,14 @@
 <section class="hero" id="top">
   <div class="hero__media" aria-hidden="true">
     <!-- Vidéo d'accueil : assets/hero.mp4 (ordinateur) et assets/hero-mobile.mp4 (téléphone), image d'attente : hero-poster.jpg -->
-    <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/hero-poster.jpg">
-      <source src="assets/hero-mobile.mp4" type="video/mp4" media="(max-width: 860px)">
-      <source src="assets/hero.mp4" type="video/mp4">
-    </video>
+    <video class="hero__video" muted loop playsinline preload="none" poster="assets/hero-poster.jpg" data-src="assets/hero.mp4" data-src-mobile="assets/hero-mobile.mp4"></video>
   </div>
   <div class="hero__veil"></div>
 
   <div class="hero__content container">
     <p class="chip chip--glass reveal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5-7-11a7 7 0 0 1 14 0c0 6-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Testé localement en Guadeloupe</p>
     <h1 class="hero__title reveal">
-      Laissez-nous planifier<span class="hero__script">vivez l'évasion tropicale</span>
+      Laissez-nous planifier ta Guadeloupe <span class="hero__script">vivez l'évasion tropicale</span>
     </h1>
     <p class="hero__lead reveal">Un E-carnet unique, construit selon tes dates, ton groupe et tes envies — avec des adresses testées sur place et sans perdre des heures à chercher.</p>
     <div class="hero__ctas reveal">
@@ -71,7 +106,7 @@
     <ul class="hero__facts reveal" aria-label="En bref">
       <li><strong>Ton voyage</strong> sur mesure</li>
       <li><strong>Aucun</strong> carnet identique</li>
-      <li><strong>4,8/5</strong> par nos voyageurs</li>
+      <li><strong>Testé</strong> en Guadeloupe</li>
     </ul>
   </div>
 
@@ -156,47 +191,47 @@
 
     <div class="themes">
       <article class="theme reveal" data-theme="aventure">
-        <img src="assets/theme-aventure.jpg" alt="Passerelle suspendue qui s’enfonce dans la forêt tropicale" loading="lazy">
+        <img src="assets/theme-aventure.webp" alt="Passerelle suspendue qui s’enfonce dans la forêt tropicale" loading="lazy">
         <div class="theme__body"><h3>Aventure</h3><p>Repousse tes limites au cœur de la nature</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="theme reveal" data-theme="bienetre">
-        <img src="assets/theme-bienetre.jpg" alt="Silhouette en posture de yoga sur la plage au coucher du soleil" loading="lazy">
+        <img src="assets/theme-bienetre.webp" alt="Silhouette en posture de yoga sur la plage au coucher du soleil" loading="lazy">
         <div class="theme__body"><h3>Bien-être</h3><p>Ressource-toi entre mer et douceur tropicale</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="theme reveal" data-theme="feminin">
-        <img src="assets/theme-feminin.jpg" alt="Bande de copines qui rient en marchant sur la plage" loading="lazy">
+        <img src="assets/theme-feminin.webp" alt="Bande de copines qui rient en marchant sur la plage" loading="lazy">
         <div class="theme__body"><h3>100 % Féminin</h3><p>Un voyage pensé par et pour les femmes</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="theme reveal" data-theme="famille">
-        <img src="assets/theme-famille.jpg" alt="Famille marchant vers la mer sur une plage de sable blanc" loading="lazy">
+        <img src="assets/theme-famille.webp" alt="Famille marchant vers la mer sur une plage de sable blanc" loading="lazy">
         <div class="theme__body"><h3>Famille</h3><p>Des souvenirs magiques à partager ensemble</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="theme reveal" data-theme="romantique">
-        <img src="assets/theme-romantique.jpg" alt="Couple qui s’embrasse face à la mer au coucher du soleil" loading="lazy">
+        <img src="assets/theme-romantique.webp" alt="Couple qui s’embrasse face à la mer au coucher du soleil" loading="lazy">
         <div class="theme__body"><h3>Romantique</h3><p>L'évasion à deux que vous méritez</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="theme reveal" data-theme="immersion">
-        <img src="assets/theme-immersion.jpg" alt="Papillon bleu sur une fleur de gingembre rouge" loading="lazy">
+        <img src="assets/theme-immersion.webp" alt="Papillon bleu sur une fleur de gingembre rouge" loading="lazy">
         <div class="theme__body"><h3>Immersion locale</h3><p>Vis la Guadeloupe comme un·e local·e</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="theme reveal" data-theme="solo">
-        <img src="assets/theme-solo.jpg" alt="Voyageuse avec sac à dos face à une baie turquoise" loading="lazy">
+        <img src="assets/theme-solo.webp" alt="Voyageuse avec sac à dos face à une baie turquoise" loading="lazy">
         <div class="theme__body"><h3>Solo</h3><p>Ta liberté, ton rythme, ton aventure</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="theme reveal" data-theme="eco">
-        <img src="assets/theme-eco.jpg" alt="Kayaks dans une mangrove aux eaux claires" loading="lazy">
+        <img src="assets/theme-eco.webp" alt="Kayaks dans une mangrove aux eaux claires" loading="lazy">
         <div class="theme__body"><h3>Éco-responsable</h3><p>Voyage avec conscience et émerveillement</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="theme reveal" data-theme="peche">
-        <img src="assets/theme-peche.jpg" alt="Canne à pêche sur un bateau en mer au lever du soleil" loading="lazy">
+        <img src="assets/theme-peche.webp" alt="Canne à pêche sur un bateau en mer au lever du soleil" loading="lazy">
         <div class="theme__body"><h3>Passion pêche</h3><p>Lagon, haute mer et prises du jour à griller</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="theme reveal" data-theme="sport">
-        <img src="assets/theme-sport.jpg" alt="Surfeuse sur une vague turquoise" loading="lazy">
+        <img src="assets/theme-sport.webp" alt="Surfeuse sur une vague turquoise" loading="lazy">
         <div class="theme__body"><h3>Sport &amp; aventure</h3><p>Surf, plongée, kayak : vis l'île à fond</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
       <article class="theme reveal" data-theme="amis">
-        <img src="assets/theme-amis.jpg" alt="Bande d'amis qui s'amusent sur la plage au coucher du soleil" loading="lazy">
+        <img src="assets/theme-amis.webp" alt="Bande d'amis qui s'amusent sur la plage au coucher du soleil" loading="lazy">
         <div class="theme__body"><h3>Friendly Vibe</h3><p>Entre amis, des souvenirs à partager</p><a class="theme__cta" href="https://locations.tropikalconciergerie.com/contact-us">Créer mon carnet <span aria-hidden="true">→</span></a></div>
       </article>
     </div>
@@ -280,34 +315,6 @@
   </div>
 </section>
 
-<!-- ============ AVIS ============ -->
-<section class="section section--sand" id="avis">
-  <div class="container">
-    <header class="section__head reveal">
-      <p class="eyebrow">Ils ont testé</p>
-      <h2>Ce qu'en disent <em>nos voyageurs</em></h2>
-      <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> <strong>4,8/5</strong> — 127 avis</p>
-    </header>
-    <div class="reviews">
-      <blockquote class="review reveal">
-        <p>« On a gagné un temps fou. Le carnet Romantique était parfait, on a découvert des plages désertes qu'on n'aurait jamais trouvées seuls. »</p>
-        <footer><strong>Sophie &amp; Marc</strong><span>Lyon · Carnet Romantique</span></footer>
-      </blockquote>
-      <blockquote class="review reveal">
-        <p>« J'ai voyagé solo avec le carnet Féminin. Chaque jour était une surprise incroyable. Merci Carnet Tropikal ! »</p>
-        <footer><strong>Camille</strong><span>Paris · Carnet Féminin</span></footer>
-      </blockquote>
-      <blockquote class="review reveal">
-        <p>« Avec 2 enfants, tout était organisé. Les activités famille étaient top et le budget parfaitement respecté. »</p>
-        <footer><strong>Famille Durand</strong><span>Bordeaux · Carnet Famille</span></footer>
-      </blockquote>
-      <blockquote class="review reveal">
-        <p>« Le meilleur investissement pour notre voyage. On a profité de chaque minute sans stress. »</p>
-        <footer><strong>Léa &amp; Julien</strong><span>Nantes</span></footer>
-      </blockquote>
-    </div>
-  </div>
-</section>
 
 <!-- ============ POURQUOI ============ -->
 <section class="section" id="pourquoi">
@@ -327,7 +334,7 @@
 
 <!-- ============ PURA VIDA ============ -->
 <section class="puravida" id="pura-vida">
-  <img class="puravida__bg" src="assets/pura-vida.jpg" alt="" loading="lazy">
+  <img class="puravida__bg" src="assets/pura-vida.webp" alt="" loading="lazy">
   <div class="puravida__veil"></div>
   <div class="container puravida__inner">
     <div class="puravida__card reveal">

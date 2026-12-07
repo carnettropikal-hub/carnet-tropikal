@@ -14,5 +14,5 @@ Site statique (HTML + CSS + JS, sans dépendance) : il s'héberge tel quel sur N
 ## À compléter avant la mise en ligne
 - Contact : +590 691 26 10 39 (téléphone et WhatsApp), carnettropikal@gmail.com — à remplacer par contact@… le moment venu (`index.html` pied de page et `CONTACT_EMAIL` dans `script.js`).
 - Newsletter : renseigner `NEWSLETTER_URL` dans `script.js` (sinon l'inscription ouvre un e-mail prérempli vers carnettropikal@gmail.com).
-- Domaine : https://carnet-tropikal.com (netlify.toml redirige www et l'ancienne adresse).
+- Domaine : https://carnet-tropikal.com, hébergé sur GitHub Pages (fichier CNAME). L'ancienne adresse carnet-tropikal.tropikalconciergerie.com doit être redirigée chez son hébergeur.
 - Boutons « Choisir ce carnet » : pointent vers la page contact (comme l'ancien site), à remplacer par les liens de vente.

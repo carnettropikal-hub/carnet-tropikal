@@ -39,18 +39,26 @@
 
   /* ---- Vidéo d'accueil : pause si l'utilisateur préfère moins d'animations ---- */
   var video = document.querySelector(".hero__video");
-  if (video && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { video.pause(); }
+  /* La vidéo ne se charge qu'après la page : le texte et l'image d'attente s'affichent tout de suite (meilleur pour Google). */
+  if (video && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    var loadVideo = function () {
+      var mobile = window.matchMedia("(max-width: 860px)").matches;
+      video.src = mobile ? video.dataset.srcMobile : video.dataset.src;
+      video.play().catch(function () {});
+    };
+    if (document.readyState === "complete") { loadVideo(); } else { window.addEventListener("load", loadVideo); }
+  }
 
   /* ---- Quiz « Quel voyageur es-tu ? » ---- */
   var CARNETS = {
-    aventure:   { nom: "Aventure",          img: "assets/theme-aventure.jpg",   txt: "Cascades, volcan et sentiers secrets : tu vas repousser tes limites." },
-    bienetre:   { nom: "Bien-être",         img: "assets/theme-bienetre.jpg",   txt: "Bains chauds, plages calmes et douceur tropicale pour te ressourcer." },
-    feminin:    { nom: "100 % Féminin",     img: "assets/theme-feminin.jpg",    txt: "Un voyage pensé par et pour les femmes, entre copines ou en solo." },
-    famille:    { nom: "Famille",           img: "assets/theme-famille.jpg",    txt: "Des activités adaptées aux enfants et un budget maîtrisé." },
-    romantique: { nom: "Romantique",        img: "assets/theme-romantique.jpg", txt: "Plages désertes, couchers de soleil et tables pour deux." },
-    immersion:  { nom: "Immersion locale",  img: "assets/theme-immersion.jpg",  txt: "Marchés, saveurs créoles et rencontres : vis l'île comme un·e local·e." },
-    solo:       { nom: "Solo",              img: "assets/theme-solo.jpg",       txt: "Ta liberté, ton rythme : un itinéraire sûr et plein de rencontres." },
-    eco:        { nom: "Éco-responsable",   img: "assets/theme-eco.jpg",        txt: "Mangroves, réserves et adresses engagées, pour voyager en conscience." }
+    aventure:   { nom: "Aventure",          img: "assets/theme-aventure.webp",   txt: "Cascades, volcan et sentiers secrets : tu vas repousser tes limites." },
+    bienetre:   { nom: "Bien-être",         img: "assets/theme-bienetre.webp",   txt: "Bains chauds, plages calmes et douceur tropicale pour te ressourcer." },
+    feminin:    { nom: "100 % Féminin",     img: "assets/theme-feminin.webp",    txt: "Un voyage pensé par et pour les femmes, entre copines ou en solo." },
+    famille:    { nom: "Famille",           img: "assets/theme-famille.webp",    txt: "Des activités adaptées aux enfants et un budget maîtrisé." },
+    romantique: { nom: "Romantique",        img: "assets/theme-romantique.webp", txt: "Plages désertes, couchers de soleil et tables pour deux." },
+    immersion:  { nom: "Immersion locale",  img: "assets/theme-immersion.webp",  txt: "Marchés, saveurs créoles et rencontres : vis l'île comme un·e local·e." },
+    solo:       { nom: "Solo",              img: "assets/theme-solo.webp",       txt: "Ta liberté, ton rythme : un itinéraire sûr et plein de rencontres." },
+    eco:        { nom: "Éco-responsable",   img: "assets/theme-eco.webp",        txt: "Mangroves, réserves et adresses engagées, pour voyager en conscience." }
   };
 
   function recommander(a) {

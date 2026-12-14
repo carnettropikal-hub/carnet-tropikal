@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Villa Christophine – Livret d'accueil</title>
-<meta name="claude:search" content="Livret d'accueil numérique d'une villa de vacances avec piscine en Guadeloupe. Le voyageur y trouve le code wifi, les contacts, les consignes de la maison, de la piscine et de la cuisine, les jours de poubelles, les commerces, restaurants et plages des environs. Page mobile aux couleurs du lagon, avec une illustration de villa et palmier.">
+<meta name="claude:search" content="Livret d'accueil numérique d'une villa de vacances avec piscine en Guadeloupe. Le voyageur y trouve le code wifi, les contacts, les consignes de la maison, de la piscine et de la cuisine, les jours de poubelles, les commerces, restaurants et plages des environs. Page mobile aux couleurs du lagon, ouverte sur une photo de la mer et une galerie de photos de la villa.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -21,7 +21,15 @@ a{color:inherit}
 .hero p{margin:0;color:#cfe7e3;max-width:56ch}
 .hero h1{font-size:clamp(36px,8vw,56px)}
 .kick{font-weight:600;color:#ffd7b0}
-.hero svg{display:block;width:100%;height:auto;max-height:320px;margin-top:8px}
+.hero{background:#0b4f54 url(christophine/mer.webp) center 62%/cover;min-height:min(78vh,640px);display:flex;align-items:flex-end}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,40,44,0) 5%,rgba(6,40,44,.55) 30%,rgba(6,40,44,.9) 75%)}
+.hero .in{position:relative;width:100%;padding-bottom:36px}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.gal figure{flex:0 0 min(82%,420px);margin:0;scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:18px;display:block}
+.gal figcaption{font-size:14px;color:var(--soft);padding:6px 4px 0}
+.galnav{display:flex;gap:8px;justify-content:flex-end;margin-top:8px}
+.galnav button{background:var(--sand);color:var(--ink);width:48px}
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;max-width:1240px;margin:auto;scrollbar-width:none}
 nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:99px;background:var(--sand);min-height:44px;display:flex;align-items:center}
@@ -68,38 +76,10 @@ footer h2{font-size:30px;color:#fff;margin-bottom:8px}
     <h1>Bienvenue à la Villa Christophine</h1>
     <p>Vue mer sur Marie-Galante, piscine privée et centre de Sainte-Anne à 10 minutes à pied. Tout ce qu'il faut pour bien vous installer : wifi, consignes de la maison, piscine, poubelles, et nos meilleures adresses pour manger et se baigner.</p>
   </div>
-  <svg viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <circle cx="960" cy="120" r="70" fill="#ffb36b"/>
-    <path d="M0 230 Q300 200 600 228 T1200 222 V320 H0Z" fill="#0f7f84"/>
-    <path d="M0 262 Q300 240 600 262 T1200 256 V320 H0Z" fill="#f3e4c6"/>
-    <g transform="translate(330 120)">
-      <rect x="0" y="40" width="300" height="110" fill="#fff6e8"/>
-      <path d="M-20 44 L150 -20 L320 44Z" fill="#e8573f"/>
-      <rect x="30" y="70" width="44" height="54" fill="#2e8f86"/><rect x="226" y="70" width="44" height="54" fill="#2e8f86"/>
-      <rect x="128" y="80" width="44" height="70" fill="#7a4a2b"/>
-      <rect x="-30" y="150" width="380" height="10" fill="#c99a63"/>
-    </g>
-    <rect x="720" y="250" width="260" height="26" rx="13" fill="#38b6c4"/>
-    <path d="M735 262 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0" stroke="#bdf0f4" stroke-width="3" fill="none"/>
-    <g fill="#1f6b3a">
-      <path d="M150 260 C160 200 170 140 168 90" stroke="#7a4a2b" stroke-width="10" fill="none"/>
-      <path d="M168 90 C120 70 90 90 70 120 C110 100 140 100 168 92Z"/>
-      <path d="M168 90 C210 60 250 70 270 100 C230 88 200 90 168 92Z"/>
-      <path d="M168 90 C150 50 160 30 190 20 C180 50 176 70 168 90Z"/>
-      <path d="M168 90 C130 90 110 120 110 150 C130 120 150 104 168 94Z"/>
-      <path d="M168 90 C210 96 236 124 236 156 C214 126 190 106 168 94Z"/>
-    </g>
-    <g fill="#245d33" opacity=".9">
-      <path d="M1080 262 C1086 220 1090 190 1088 160" stroke="#7a4a2b" stroke-width="7" fill="none"/>
-      <path d="M1088 160 C1056 146 1036 160 1024 180 C1050 168 1070 166 1088 162Z"/>
-      <path d="M1088 160 C1116 140 1146 146 1158 168 C1130 160 1110 160 1088 162Z"/>
-      <path d="M1088 160 C1076 134 1084 120 1104 112 C1096 134 1094 146 1088 160Z"/>
-    </g>
-  </svg>
 </header>
 
 <nav aria-label="Sections"><div class="scroll">
-  <a href="#essentiel">L'essentiel</a><a href="#maison">La maison</a><a href="#eau">Eau &amp; électricité</a><a href="#piscine">Piscine</a><a href="#cuisine">Cuisine &amp; linge</a><a href="#poubelles">Poubelles</a><a href="#courses">Courses</a><a href="#restos">Restaurants</a><a href="#plages">Plages</a>
+  <a href="#essentiel">L'essentiel</a><a href="#photos">La villa</a><a href="#maison">La maison</a><a href="#eau">Eau &amp; électricité</a><a href="#piscine">Piscine</a><a href="#cuisine">Cuisine &amp; linge</a><a href="#poubelles">Poubelles</a><a href="#courses">Courses</a><a href="#restos">Restaurants</a><a href="#plages">Plages</a>
 </div></nav>
 
 <main>
@@ -140,6 +120,13 @@ footer h2{font-size:30px;color:#fff;margin-bottom:8px}
       <div class="row"><b>Urgences (SAMU)</b><span class="tel">15 · 112</span></div>
     </div>
   </div>
+</section>
+
+<section id="photos">
+  <h2>La villa en images</h2>
+  <p class="lead">Terrasse, piscine, chambres climatisées et vue sur la mer.</p>
+  <div class="gal" id="gal"></div>
+  <div class="galnav"><button type="button" id="prev" aria-label="Photo précédente">‹</button><button type="button" id="next" aria-label="Photo suivante">›</button></div>
 </section>
 
 <section id="maison">
@@ -403,6 +390,13 @@ const beaches=[
 ];
 document.getElementById('beachGrid').innerHTML=beaches.map(([h,l])=>`<div class="card"><h3>${h}</h3>${l.map(([n,d])=>`<div class="row"><b>${n}</b><span>${d}</span></div>`).join('')}</div>`).join('');
 
+const pics=[["terrasse-piscine","Le salon de terrasse face à la piscine"],["repas-terrasse","La table sous la varangue"],["chambre","Une chambre avec moustiquaire"],["salon","Le salon"],["salle-de-bain","La salle de bain"],["mer","La mer au coucher du soleil"]];
+const gal=document.getElementById('gal');
+gal.innerHTML=pics.map(([f,c])=>`<figure><img src="christophine/${f}.webp" alt="${c}" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+const step=d=>gal.scrollBy({left:d*gal.querySelector('figure').offsetWidth+d*12,behavior:'smooth'});
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+gal.tabIndex=0;gal.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 const toast=document.getElementById('toast');
 document.getElementById('copyWifi').addEventListener('click',async()=>{
   let ok=true;try{await navigator.clipboard.writeText('christo971')}catch(e){ok=false}

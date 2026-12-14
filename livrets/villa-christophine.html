@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Villa Christophine – Livret d'accueil</title>
+<meta name="claude:search" content="Livret d'accueil numérique d'une villa de vacances avec piscine en Guadeloupe. Le voyageur y trouve le code wifi, les contacts, les consignes de la maison, de la piscine et de la cuisine, les jours de poubelles, les commerces, restaurants et plages des environs. Page mobile aux couleurs du lagon, avec une illustration de villa et palmier.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fffaf1,#0b2326);--card:light-dark(#ffffff,#123236);--ink:light-dark(#10282b,#eef6f4);--soft:light-dark(#4d6264,#a9c3c0);--sea:#0d6e73;--deep:light-dark(#0b4f54,#082a2d);--coral:#e8573f;--sand:light-dark(#f3e4c6,#1c3d40);--line:light-dark(#e6dcc8,#24474a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;margin:0}
+a{color:inherit}
+.hero{background:var(--deep);color:#f4fbf9;position:relative;overflow:hidden}
+.hero .in{max-width:1240px;margin:auto;padding:28px 20px 0;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.hero p{margin:0;color:#cfe7e3;max-width:56ch}
+.hero h1{font-size:clamp(36px,8vw,56px)}
+.kick{font-weight:600;color:#ffd7b0}
+.hero svg{display:block;width:100%;height:auto;max-height:320px;margin-top:8px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;max-width:1240px;margin:auto;scrollbar-width:none}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:99px;background:var(--sand);min-height:44px;display:flex;align-items:center}
+nav a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+main{max-width:1240px;margin:auto;padding:8px 16px 40px}
+section{padding:36px 0 8px;border-bottom:1px solid var(--line)}
+section>h2{font-size:clamp(28px,5vw,38px);margin-bottom:6px}
+section>.lead{color:var(--soft);margin:0 0 18px;max-width:62ch}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card ul{margin:0;padding-left:20px}.card li{margin:6px 0}
+.wifi{background:var(--sea);color:#fff;border:0;display:grid;gap:10px}
+.wifi .k{font-size:14px;opacity:.85}
+.wifi .v{font:700 24px/1.2 Figtree,sans-serif;overflow-wrap:anywhere}
+button{font:600 16px Figtree,sans-serif;min-height:44px;padding:10px 16px;border-radius:12px;border:0;background:#fff;color:var(--sea);cursor:pointer}
+.alert{background:var(--coral);color:#fff;border:0}
+.alert h3{color:#fff}
+.tel{font-weight:700;white-space:nowrap}
+.row{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line)}
+.row:first-of-type{border-top:0}
+.row b{font-weight:700}
+.row span{color:var(--soft);font-size:15px;flex:1 1 220px}
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:6px}
+.day{border-radius:12px;background:var(--sand);padding:8px 4px;text-align:center;font-size:13px;min-height:84px}
+.day b{display:block;font-size:14px;margin-bottom:4px}
+.bin{display:block;border-radius:8px;padding:3px 2px;margin-top:3px;font-weight:600;font-size:12px}
+.g{background:#5d6668;color:#fff}.j{background:#f2c230;color:#2b2200}.m{background:var(--sea);color:#fff}
+.tag{display:inline-block;font-size:13px;font-weight:600;background:var(--sand);border-radius:99px;padding:2px 10px;margin:2px 4px 2px 0}
+h4{margin:18px 0 4px;font-size:17px;color:var(--sea)}
+:root[data-theme=dark] h4{color:#6fd0c8}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) h4{color:#6fd0c8}}
+footer{background:var(--deep);color:#d5ebe7;text-align:center;padding:36px 20px}
+footer h2{font-size:30px;color:#fff;margin-bottom:8px}
+.note{font-size:13px;color:var(--soft)}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:99px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none}
+#toast.on{opacity:1}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="in">
+    <span class="kick">Sainte-Anne · Guadeloupe</span>
+    <h1>Bienvenue à la Villa Christophine</h1>
+    <p>Tout ce qu'il faut pour bien vous installer : wifi, consignes de la maison, piscine, poubelles, et nos meilleures adresses pour manger et se baigner.</p>
+  </div>
+  <svg viewBox="0 0 1200 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <circle cx="960" cy="120" r="70" fill="#ffb36b"/>
+    <path d="M0 230 Q300 200 600 228 T1200 222 V320 H0Z" fill="#0f7f84"/>
+    <path d="M0 262 Q300 240 600 262 T1200 256 V320 H0Z" fill="#f3e4c6"/>
+    <g transform="translate(330 120)">
+      <rect x="0" y="40" width="300" height="110" fill="#fff6e8"/>
+      <path d="M-20 44 L150 -20 L320 44Z" fill="#e8573f"/>
+      <rect x="30" y="70" width="44" height="54" fill="#2e8f86"/><rect x="226" y="70" width="44" height="54" fill="#2e8f86"/>
+      <rect x="128" y="80" width="44" height="70" fill="#7a4a2b"/>
+      <rect x="-30" y="150" width="380" height="10" fill="#c99a63"/>
+    </g>
+    <rect x="720" y="250" width="260" height="26" rx="13" fill="#38b6c4"/>
+    <path d="M735 262 q20 -6 40 0 t40 0 t40 0 t40 0 t40 0" stroke="#bdf0f4" stroke-width="3" fill="none"/>
+    <g fill="#1f6b3a">
+      <path d="M150 260 C160 200 170 140 168 90" stroke="#7a4a2b" stroke-width="10" fill="none"/>
+      <path d="M168 90 C120 70 90 90 70 120 C110 100 140 100 168 92Z"/>
+      <path d="M168 90 C210 60 250 70 270 100 C230 88 200 90 168 92Z"/>
+      <path d="M168 90 C150 50 160 30 190 20 C180 50 176 70 168 90Z"/>
+      <path d="M168 90 C130 90 110 120 110 150 C130 120 150 104 168 94Z"/>
+      <path d="M168 90 C210 96 236 124 236 156 C214 126 190 106 168 94Z"/>
+    </g>
+    <g fill="#245d33" opacity=".9">
+      <path d="M1080 262 C1086 220 1090 190 1088 160" stroke="#7a4a2b" stroke-width="7" fill="none"/>
+      <path d="M1088 160 C1056 146 1036 160 1024 180 C1050 168 1070 166 1088 162Z"/>
+      <path d="M1088 160 C1116 140 1146 146 1158 168 C1130 160 1110 160 1088 162Z"/>
+      <path d="M1088 160 C1076 134 1084 120 1104 112 C1096 134 1094 146 1088 160Z"/>
+    </g>
+  </svg>
+</header>
+
+<nav aria-label="Sections"><div class="scroll">
+  <a href="#essentiel">L'essentiel</a><a href="#maison">La maison</a><a href="#eau">Eau &amp; électricité</a><a href="#piscine">Piscine</a><a href="#cuisine">Cuisine &amp; linge</a><a href="#poubelles">Poubelles</a><a href="#courses">Courses</a><a href="#restos">Restaurants</a><a href="#plages">Plages</a>
+</div></nav>
+
+<main>
+<section id="essentiel">
+  <h2>L'essentiel</h2>
+  <p class="lead">À garder sous la main pendant tout le séjour.</p>
+  <div class="grid">
+    <div class="card wifi">
+      <div><div class="k">Réseau wifi</div><div class="v">CanalBox-CHRISTO</div></div>
+      <div><div class="k">Mot de passe</div><div class="v">christo971</div></div>
+      <button id="copyWifi" type="button">Copier le mot de passe</button>
+    </div>
+    <div class="card">
+      <h3>Votre hôte : Colette</h3>
+      <div class="row"><b>Mobile / WhatsApp 24h/24</b><a class="tel" href="https://wa.me/590690336996">+590 690 33 69 96</a></div>
+      <div class="row"><b>Fixe</b><span class="tel">05 90 88 08 21</span></div>
+      <div class="row"><b>Site</b><a href="https://christophine.fr">christophine.fr</a></div>
+    </div>
+    <div class="card">
+      <h3>Adresse</h3>
+      <p style="margin:0 0 8px"><b>Entrée :</b> 15 rue Georges Troupé, 97180 Sainte-Anne</p>
+      <p style="margin:0" class="note">Villa : 9, Lotissement Marguerite, Morne Valette, 97180 Sainte-Anne</p>
+    </div>
+    <div class="card">
+      <h3>Numéros utiles</h3>
+      <div class="row"><b>Taxi Stéphane</b><span class="tel">06 90 43 39 46</span></div>
+      <div class="row"><b>Dr Gasq, Bd Ibéné</b><span class="tel">05 90 88 18 37</span></div>
+      <div class="row"><b>Centre médical French</b><span class="tel">05 90 48 70 30</span></div>
+      <div class="row"><b>Kiné-ostéo G. Bottino</b><span class="tel">06 90 38 60 83</span></div>
+      <div class="row"><b>Urgences (SAMU)</b><span class="tel">15 · 112</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="maison">
+  <h2>La maison</h2>
+  <p class="lead">Quelques consignes pour garder la villa en bon état, pour le plaisir de tous.</p>
+  <div class="grid">
+    <div class="card alert">
+      <h3>À chaque sortie</h3>
+      <ul>
+        <li>Fermez toujours le <b>grand portail</b>, et à clé la nuit.</li>
+        <li>Fermez la villa à clé et <b>tous les volets</b> ouverts (y compris à l'étage).</li>
+        <li>Éteignez <b>clims et ventilateurs</b>.</li>
+        <li>Vérifiez qu'<b>Orus</b>, le chat, est bien dehors.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Fosse septique</h3>
+      <ul>
+        <li>Rien dans les toilettes à part le papier toilette.</li>
+        <li>Pas de graisse ni d'huile dans l'évier.</li>
+      </ul>
+      <h3 style="margin-top:16px">Feu</h3>
+      <ul>
+        <li>Ne pas fumer dans la villa (terrasse autorisée, cendriers fournis). Pas de mégots dans le jardin.</li>
+        <li>Bougies dans un photophore, une assiette ou un verre.</li>
+        <li>Spirales anti-moustiques sur une assiette, jamais sur les marches ni les volets en bois.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Petits détails</h3>
+      <ul>
+        <li>Store de la fenêtre du salon télé (étage) : à descendre, la fenêtre ferme mal.</li>
+        <li>Panneaux du bar cuisine-terrasse : retenez-les en fermant, les crochets abîment le bois.</li>
+        <li>Salle de bain : posez les flacons sur les assiettes prévues (le bois se tache).</li>
+        <li>Spots solaires de la terrasse : télécommande dans le tiroir de la console blanche près de la table.</li>
+        <li>Serviettes : à sécher sur les barres sous la fenêtre de la chambre parentale et derrière la villa, pas sur la barrière de la piscine.</li>
+        <li>Un grand verre d'eau par jour pour la fougère frisée de la terrasse, merci !</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Départ</h3>
+      <ul>
+        <li>Laissez la villa propre, ou ménage par nos soins : <b>80 €</b>.</li>
+        <li>Vaisselle cassée : prévoir son remplacement ou remboursement.</li>
+        <li>Le loueur décline toute responsabilité en cas de perte ou vol.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="eau">
+  <h2>Eau &amp; électricité</h2>
+  <p class="lead">La villa est autonome en partie : citerne d'eau de pluie et panneaux solaires. Un peu d'attention évite les pannes.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Eau de ville</h3>
+      <p style="margin:0">Les coupures sont fréquentes ; une citerne tampon (près du portail) prend le relais. Économisez l'eau : douches courtes, robinet fermé pendant le brossage des dents, sinon vous risquez de vous retrouver sans eau.</p>
+    </div>
+    <div class="card">
+      <h3>Eau de pluie <span class="tag">non potable</span></h3>
+      <p style="margin:0 0 8px">La citerne derrière la palissade du parking alimente les toilettes du rez-de-chaussée, le jet d'eau près de la cuisine (pratique pour rincer le sable des pieds) et la douche de la piscine. <b>Ne la buvez pas.</b></p>
+      <p style="margin:0" class="note">Sans pluie, elle ne se remplit pas. Si elle se vide : à la toilette de la salle de bain du bas, fermez le robinet du flotteur eau de pluie et ouvrez celui de l'eau de ville.</p>
+    </div>
+    <div class="card">
+      <h3>Électricité &amp; clim</h3>
+      <ul>
+        <li>Compteur dans le cajibi de la cuisine.</li>
+        <li>Clim jamais <b>sous 21 °C</b> (sinon elle goutte).</li>
+        <li>Jamais de clim dans une chambre vide ; inutile de l'allumer longtemps avant de vous coucher.</li>
+        <li>En usage continu, les batteries solaires se vident et c'est la panne.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="piscine">
+  <h2>Piscine</h2>
+  <p class="lead">Profondeur 1,80 m au milieu : pas de plongeon ni de saut la tête la première.</p>
+  <div class="grid">
+    <div class="card alert">
+      <h3>Sécurité</h3>
+      <ul>
+        <li>Enfants toujours accompagnés d'un adulte.</li>
+        <li>On ne court pas sur le deck, on ne se pousse pas.</li>
+        <li>Carrelage de la villa <b>très glissant</b> pieds mouillés.</li>
+        <li>Pas d'alcool, de verre ni d'objets tranchants autour de la piscine.</li>
+        <li>Soleil : évitez 10h–15h, le vent masque les coups de soleil.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Avant de vous baigner</h3>
+      <ul>
+        <li>Douche (eau de pluie) et passage aux toilettes.</li>
+        <li>Crèmes résistantes à l'eau, de préférence après la baignade. <b>Pas de crème colorée</b> : 50 € retenus sur la caution si la ligne d'eau est tachée.</li>
+        <li>De retour de la plage, changez de maillot : 50 € retenus s'il reste du sable au fond au départ.</li>
+        <li>Cheveux longs attachés, rien jeté dans l'eau.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Entretien &amp; confort</h3>
+      <ul>
+        <li>Chaque matin : soulevez le couvercle rond au bout de la piscine, sortez le panier, rincez le filtre en tissu au jet d'eau (robinets derrière le poteau de la douche).</li>
+        <li>Lumière et moteur s'allument tout seuls.</li>
+        <li>Pisciniste Jean-Christophe : <b>mercredi 9h30–11h</b>, il a la clé du portail.</li>
+        <li>Pas de maillot mouillé sur les canapés. Serviettes de plage dans le placard ; serviettes de toilette restent à la maison.</li>
+        <li>Matelas rentrés et parasol fermé après usage.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="cuisine">
+  <h2>Cuisine &amp; linge</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Cuisine</h3>
+      <ul>
+        <li>Liquide vaisselle dans le distributeur intégré ; savon mains dans le distributeur rose à droite de l'évier.</li>
+        <li><b>Lave-vaisselle</b> (pastilles non fournies) : bouton marche haut gauche → bouton P haut droite → durée → départ en bas à droite.</li>
+        <li>Rangez pain, pâtes, etc. <b>au frigo</b> : fourmis et cafards adorent.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Local &amp; lave-linge</h3>
+      <ul>
+        <li>Terrasse derrière la cuisine, 2 portes à gauche : 1<sup>re</sup> l'atelier, 2<sup>e</sup> le local.</li>
+        <li>Dans le local : lave-linge, produits ménagers, table et chaises pliantes, sac de pique-nique (en haut de l'étagère).</li>
+        <li><b>Lave-linge</b> : bouton à gauche puis grosse molette pour le programme. Lessive et adoucissant non fournis.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="poubelles">
+  <h2>Poubelles</h2>
+  <p class="lead">À déposer sur la gauche, à l'intersection de la petite route à gauche, le soir du passage.</p>
+  <div class="card">
+    <div class="week" id="week"></div>
+    <p class="note" style="margin:12px 0 0"><span class="bin g" style="display:inline-block;padding:2px 8px">Grise</span> ordures ménagères · <span class="bin j" style="display:inline-block;padding:2px 8px">Jaune</span> carton, plastique, conserves · <span class="bin m" style="display:inline-block;padding:2px 8px">Marché</span> nocturne des producteurs</p>
+  </div>
+</section>
+
+<section id="courses">
+  <h2>Courses</h2>
+  <p class="lead">Coup de cœur : le marché nocturne des producteurs, jeudi 17h–21h près du stade en bas du lotissement (au stop à gauche puis 1<sup>re</sup> à droite). Coco fraîche, jus de canne, boudins créoles.</p>
+  <div class="grid" id="shops"></div>
+</section>
+
+<section id="restos">
+  <h2>Restaurants</h2>
+  <p class="lead">Les adresses de Colette, de Sainte-Anne à Basse-Terre.</p>
+  <div class="grid" id="restoGrid"></div>
+</section>
+
+<section id="plages">
+  <h2>Plages</h2>
+  <p class="lead">Grande-Terre regorge de plages magnifiques à quelques minutes.</p>
+  <div class="grid" id="beachGrid"></div>
+</section>
+</main>
+
+<footer>
+  <h2>Bon séjour en Guadeloupe !</h2>
+  <p style="margin:0 0 6px">Une question ? Colette reste joignable 24h/24 sur WhatsApp : <a class="tel" href="https://wa.me/590690336996">+590 690 33 69 96</a></p>
+  <p class="note" style="color:#a9cfc9;margin:0">Attention aux coups de soleil : avec le vent, on ne les sent pas arriver !</p>
+</footer>
+<div id="toast" role="status"></div>
+
+<script>
+{
+const esc=s=>s;
+const days=[["Lun",[]],["Mar",[]],["Mer",[["j","Jaune 18h30"]]],["Jeu",[["g","Grise 18h"],["m","Marché"]]],["Ven",[]],["Sam",[]],["Dim",[["g","Grise 18h"]]]];
+document.getElementById('week').innerHTML=days.map(([d,b])=>`<div class="day"><b>${d}</b>${b.map(([c,t])=>`<span class="bin ${c}">${t}</span>`).join('')}</div>`).join('');
+
+const shops=[
+ ["À Sainte-Anne",[
+  ["Médy Pêcheur","Poisson frais, langouste, lambi. Bd Ibéné juste avant la gendarmerie · 0690 93 69 37"],
+  ["My Auchan","Grand bâtiment orange sur le Bd Ibéné. Dépannage, assez cher. À côté : boulangerie L'Ambassade des Gourmandises"],
+  ["Sainte-Anne Supermarché","À côté du cimetière, moins cher que My Auchan"],
+  ["Carrefour Express","Bd Ibéné"],
+  ["Leader Price + boulangerie + Gifi","Route de St-François, 3 km"],
+  ["Marché du Bd Ibéné","Tous les jours, plutôt cher (revendeurs)"]]],
+ ["À Saint-François (16 km)",[
+  ["Monoprix","Nationale 4, sur la gauche. Bien achalandé, assez cher"],
+  ["Carrefour Contact","Rond-point Luther King"],
+  ["Super U","Avenue de l'Europe, vers la Marina"],
+  ["Boulangerie ALéonar","Près du stade, entrée Résidence Crystal Beach. Une des meilleures de Guadeloupe"]]],
+ ["Gosier et au-delà",[
+  ["Gosier 8 à 8","Direction bourg du Gosier · 8h–19h30 · 0590 84 32 89"],
+  ["Boulangeries Gahagnon & For'Mi'Dable","Rond-point de St-Félix / haut de la côte de Périnette"],
+  ["Leclerc","Plaine Gosier (N4, 10 km) ou grand Leclerc Bas-du-Fort (17 km)"],
+  ["Carrefour Destreland","Baie-Mahault, ~25 km : 200 boutiques, Decathlon…"],
+  ["Abymes Milénis / Dothémare","20 km : cinéma, Conforama, Darty, Gifi, Kayser…"]]],
+ ["Marchés nocturnes",[
+  ["Mardi","La Rotonde, St-François"],["Mercredi","Le Moule, front de mer"],["Jeudi","Sainte-Anne, près du stade"],["Vendredi","Le Gosier, près du cimetière"]]]
+];
+document.getElementById('shops').innerHTML=shops.map(([h,l])=>`<div class="card"><h3>${h}</h3>${l.map(([n,d])=>`<div class="row"><b>${n}</b><span>${d}</span></div>`).join('')}</div>`).join('');
+
+const restos=[
+ ["Sainte-Anne",[
+  ["La Rotisserie","Midi seulement, à emporter : poulets, grillades, frites maison · 0690 97 29 74"],
+  ["Douceurs Kreyol","Créole, très bon et pas cher · 0590 84 58 31"],
+  ["Le Koud Food","Près des 3 ponts, musique ven. et sam. soir · 0690 05 59 71"],
+  ["Lucullus","Rue de la plage, midi et soir · 0590 85 44 29"],
+  ["Le Nil","Au bout de la plage, très joli cadre · 0690 95 78 27"],
+  ["La Casa del Bokit","Camion : bokits et agoulous, pas cher et bon"],
+  ["CocoNack","Entrée de la plage, midi. Dites que vous venez de Christophine !"],
+  ["Koté Sud","Le soir, cosy, mieux vaut réserver · 0590 88 17 31"],
+  ["Chez Johanna","Antillais pas cher, midi · 0690 91 54 08"],
+  ["La Terrasse","Plage de Bois Jolan, cadre superbe, midi le week-end · 0650 77 91 12"],
+  ["Camion de Lélène","Tous les soirs Bd Ibéné, très bon bokit"]]],
+ ["Saint-François",[
+  ["L'Arobase Café","Marina, midi · 0590 88 73 77"],
+  ["Il's Café","Marina"],
+  ["Les Pieds dans l'eau","Langoustes à prix raisonnables · 0590 88 60 02"],
+  ["Ti Maki Gourmand","Route du Moule, à réserver · 0690 28 87 34"],
+  ["Les Raisins Clairs","Plage des Raisins Clairs, court-bouillon de poisson"],
+  ["La Plage","Bout des Raisins Clairs, très sympa · 0590 68 07 04"],
+  ["La Kaz Kreol a Kri Kri","Route de l'Anse à la Gourde · 0690 92 56 92"],
+  ["Hostellerie des Châteaux","Piscine et bonne cuisine · 0590 85 54 08"],
+  ["La Rhumerie du Pirate","Antillais, plutôt à midi · 0590 83 25 94"],
+  ["Le Colombo","Pointe des Châteaux, pieds dans le sable à midi · 0590 88 41 29"]]],
+ ["Le Moule & Gosier",[
+  ["La Tonnelle (Moule)","Boui-boui antillais, bon et pas cher"],
+  ["Le Spot (Moule)","Front de mer, spot de surf · 0590 85 66 02"],
+  ["O'Sole Mio (Moule)","Italien, concert le samedi soir · 0690 93 35 57"],
+  ["Omsaya (Gosier)","Apéro sunset plage de la Datcha, superbes cocktails"],
+  ["An Ka Marie (Gosier)","Chez l'habitant, sur réservation · 0690 72 31 20"],
+  ["Au Ti Creux (Gosier)","Réputé pour ses bokits"],
+  ["La Baie des Pélicans / La Frégate","Port de St-Félix / Marina Bas-du-Fort"]]],
+ ["Nord & Basse-Terre",[
+  ["Aux Bons Amis (Anse-Bertrand)","Anse Laborde, langouste entière 30 €/pers. sur réservation · Élise 0690 75 61 10"],
+  ["Chez Francine (Cluny, Ste-Rose)","Poisson grillé, arrivez à midi pile · 0690 43 48 32"],
+  ["Le Chill (Riflet, Deshaies)","Pieds dans le sable · 0690 96 98 09"],
+  ["Jardin botanique (Deshaies)","Réservez, à midi pile · 0590 28 43 02"],
+  ["La Touna (Bouillante)","Gastronomique · 0590 98 70 10"],
+  ["Malendure (Bouillante)","Camions et petits restos de plage"]]]
+];
+document.getElementById('restoGrid').innerHTML=restos.map(([h,l])=>`<div class="card"><h3>${h}</h3>${l.map(([n,d])=>`<div class="row"><b>${n}</b><span>${d}</span></div>`).join('')}</div>`).join('');
+
+const beaches=[
+ ["Sainte-Anne",[
+  ["Plage du bourg","Très prisée, plein de restos et bars"],
+  ["La Caravelle","Après le cimetière direction Pointe-à-Pitre, à gauche route du Rotabas"],
+  ["Bois Jolan","Sauvage, eau peu profonde, idéale avec enfants. Évitez le week-end. Direction St-François, 1er rond-point à droite, puis chemin Congo"],
+  ["Gros Sable","Route du Relais du Moulin : spot de surf"]]],
+ ["Gosier",[
+  ["Petit-Havre","Direction Ste-Anne, à gauche dans la montée de Mare-Gaillard"],
+  ["La Datcha","Dans le bourg, à gauche au cimetière"]]],
+ ["Saint-François & Le Moule",[
+  ["Raisins Clairs","Entrée de St-François après le collège"],
+  ["Anse à la Gourde & Salines","Route de la Pointe des Châteaux, carbets pique-nique"],
+  ["Anse à l'Eau","Route de Dubedou"],
+  ["L'Autre Bord","Le Moule"]]],
+ ["Nord Grande-Terre",[
+  ["Le Souffleur (Port-Louis)","Magnifique, partez avant 14h (yinyins qui piquent). Carbets pique-nique"],
+  ["La Chapelle & Anse Laborde (Anse-Bertrand)","Très jolies et peu fréquentées"]]]
+];
+document.getElementById('beachGrid').innerHTML=beaches.map(([h,l])=>`<div class="card"><h3>${h}</h3>${l.map(([n,d])=>`<div class="row"><b>${n}</b><span>${d}</span></div>`).join('')}</div>`).join('');
+
+const toast=document.getElementById('toast');
+document.getElementById('copyWifi').addEventListener('click',async()=>{
+  let ok=true;try{await navigator.clipboard.writeText('christo971')}catch(e){ok=false}
+  toast.textContent=ok?'Mot de passe copié':'Mot de passe : christo971';
+  toast.classList.add('on');setTimeout(()=>toast.classList.remove('on'),2200);
+});
+}
+</script>
+</body>
+</html>
